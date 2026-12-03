@@ -15,7 +15,7 @@
     "students": "160+",
     "year": "2017",
     "success_rate": "92%",
-    "teachers": "6"
+    "teachers": "4"
   },
   "hero": {
     "title": "Dis \"Bonjour\"",
@@ -40,28 +40,12 @@
       "photo": "/images/teacher-ali.jpg"
     },
     {
-      "name": "Zoey",
-      "title_en": "Fudan French Graduate | UBC Education MA | 50+ B2 Success Stories",
-      "title_fr": "Diplômée Fudan & Maîtrise UBC | 50+ étudiants au niveau B2",
-      "bio_en": "Zoey holds a Bachelor's in French Language from Fudan University and a Master's in Education from UBC. Warm, outgoing, and genuinely caring, she creates a supportive and encouraging environment where students feel confident to speak and grow. Over the past 3 years specializing in TCF Canada preparation, she has guided 50+ students to achieve B2-level scores — and she brings the same enthusiasm and dedication to every single class.",
-      "bio_fr": "Zoey est titulaire d'une licence en langue française de l'Université Fudan et d'une maîtrise en éducation de l'UBC. Chaleureuse, ouverte et profondément attentionnée, elle crée une atmosphère bienveillante où les étudiants osent parler et progressent en confiance. Au cours des 3 dernières années consacrées à la préparation au TCF Canada, elle a accompagné plus de 50 étudiants jusqu'au niveau B2 — avec le même enthousiasme et la même implication pour chaque cours.",
-      "photo": "/images/teacher-zoey.jpg"
-    },
-    {
       "name": "Hana Nessakh",
       "title_en": "French Instructor | TCF Exam Administration Experience",
       "title_fr": "Professeure de français | Expérience en administration du TCF",
       "bio_en": "Hana has taught French at international schools and the University of Jordan. Her experience includes coordinating a French department, rating French language assessments, and administering TCF exams in Vancouver. She is pursuing doctoral studies in translation at the University of Ottawa.",
       "bio_fr": "Hana a enseigné le français dans des écoles internationales et à l’Université de Jordanie. Elle a coordonné un département de français, évalué des épreuves de langue française et participé à l’administration du TCF à Vancouver. Elle poursuit un doctorat en traductologie à l’Université d’Ottawa.",
       "photo": "/images/teacher-hana.png"
-    },
-    {
-      "name": "Brian Mak",
-      "title_en": "French Language Specialist | University of Manitoba French Major",
-      "title_fr": "Spécialiste de français | Majeure avancée en français",
-      "bio_en": "Brian holds a Bachelor of Arts with an Advanced Major in French and a Minor in Russian from the University of Manitoba. He has experience in one-on-one and small-group French instruction, lesson planning, grammar, pronunciation, and conversation coaching for beginner to intermediate learners.",
-      "bio_fr": "Brian est titulaire d'un baccalauréat avec majeure avancée en français et mineure en russe de l'Université du Manitoba. Il possède de l'expérience en enseignement individuel et en petits groupes, avec un accent sur la grammaire, la prononciation et la conversation pour les niveaux débutant à intermédiaire.",
-      "photo": "/images/teacher-brian.jpg"
     },
     {
       "name": "Ambre",
