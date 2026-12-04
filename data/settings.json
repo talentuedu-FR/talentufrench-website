@@ -25,10 +25,10 @@
   "teachers": [
     {
       "name": "Hana Nessakh",
-      "title_en": "Current TCF Examiner | French Instructor",
-      "title_fr": "Examinatrice du TCF en exercice | Professeure de français",
-      "bio_en": "Hana is a current TCF examiner. She has taught French at international schools and the University of Jordan, coordinated a French department, and rated French language assessments. She is pursuing doctoral studies in translation at the University of Ottawa.",
-      "bio_fr": "Hana est examinatrice du TCF en exercice. Elle a enseigné le français dans des écoles internationales et à l’Université de Jordanie, coordonné un département de français et évalué des épreuves de langue française. Elle poursuit un doctorat en traductologie à l’Université d’Ottawa.",
+      "title_en": "TCF Examiner | French Instructor",
+      "title_fr": "Examinatrice du TCF | Professeure de français",
+      "bio_en": "Hana is a TCF examiner. She has taught French at international schools and the University of Jordan, coordinated a French department, and rated French language assessments. She is pursuing doctoral studies in translation at the University of Ottawa.",
+      "bio_fr": "Hana est examinatrice du TCF. Elle a enseigné le français dans des écoles internationales et à l’Université de Jordanie, coordonné un département de français et évalué des épreuves de langue française. Elle poursuit un doctorat en traductologie à l’Université d’Ottawa.",
       "photo": "/images/teacher-hana.png"
     },
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Amine Bendahou",
-      "title_en": "Current TCF Examiner | French Instructor",
-      "title_fr": "Examinateur du TCF en exercice | Professeur de français",
-      "bio_en": "Amine is a current TCF examiner. He holds a PhD in science from Mohammed V University and has more than seven years of experience in education and training, including university-level teaching in French. He helps learners prepare for TCF and TEF Canada through practice exams and personalized study plans.",
-      "bio_fr": "Amine est examinateur du TCF en exercice. Titulaire d’un doctorat en sciences de l’Université Mohammed V, il compte plus de sept ans d’expérience en éducation et en formation, dont l’enseignement universitaire en français. Il accompagne les apprenants dans leur préparation au TCF et au TEF Canada avec des examens blancs et des plans d’étude personnalisés.",
+      "title_en": "TCF Examiner | French Instructor",
+      "title_fr": "Examinateur du TCF | Professeur de français",
+      "bio_en": "Amine is a TCF examiner. He holds a PhD in science from Mohammed V University and has more than seven years of experience in education and training, including university-level teaching in French. He helps learners prepare for TCF and TEF Canada through practice exams and personalized study plans.",
+      "bio_fr": "Amine est examinateur du TCF. Titulaire d’un doctorat en sciences de l’Université Mohammed V, il compte plus de sept ans d’expérience en éducation et en formation, dont l’enseignement universitaire en français. Il accompagne les apprenants dans leur préparation au TCF et au TEF Canada avec des examens blancs et des plans d’étude personnalisés.",
       "photo": "/images/teacher-amine.jpg"
     },
     {
