@@ -25,10 +25,10 @@
   "teachers": [
     {
       "name": "Hana Nessakh",
-      "title_en": "French Instructor",
-      "title_fr": "Professeure de français",
-      "bio_en": "Hana has taught French at international schools and the University of Jordan. Her experience includes coordinating a French department, rating French language assessments, and administering TCF exams in Vancouver. She is pursuing doctoral studies in translation at the University of Ottawa.",
-      "bio_fr": "Hana a enseigné le français dans des écoles internationales et à l’Université de Jordanie. Elle a coordonné un département de français, évalué des épreuves de langue française et participé à l’administration du TCF à Vancouver. Elle poursuit un doctorat en traductologie à l’Université d’Ottawa.",
+      "title_en": "Current TCF Examiner | French Instructor",
+      "title_fr": "Examinatrice du TCF en exercice | Professeure de français",
+      "bio_en": "Hana is a current TCF examiner. She has taught French at international schools and the University of Jordan, coordinated a French department, and rated French language assessments. She is pursuing doctoral studies in translation at the University of Ottawa.",
+      "bio_fr": "Hana est examinatrice du TCF en exercice. Elle a enseigné le français dans des écoles internationales et à l’Université de Jordanie, coordonné un département de français et évalué des épreuves de langue française. Elle poursuit un doctorat en traductologie à l’Université d’Ottawa.",
       "photo": "/images/teacher-hana.png"
     },
     {
@@ -41,18 +41,18 @@
     },
     {
       "name": "Amine Bendahou",
-      "title_en": "French Instructor | TCF & TEF Canada Preparation",
-      "title_fr": "Professeur de français | Préparation au TCF et au TEF Canada",
-      "bio_en": "Amine holds a PhD in science from Mohammed V University and has more than seven years of experience in education and training, including university-level teaching in French. He teaches grammar, vocabulary and pronunciation and helps learners prepare for TCF and TEF Canada through practice exams and personalized study plans.",
-      "bio_fr": "Titulaire d’un doctorat en sciences de l’Université Mohammed V, Amine compte plus de sept ans d’expérience en éducation et en formation, dont l’enseignement universitaire en français. Il enseigne la grammaire, le vocabulaire et la prononciation et accompagne les apprenants dans leur préparation au TCF et au TEF Canada avec des examens blancs et des plans d’étude personnalisés.",
+      "title_en": "Current TCF Examiner | French Instructor",
+      "title_fr": "Examinateur du TCF en exercice | Professeur de français",
+      "bio_en": "Amine is a current TCF examiner. He holds a PhD in science from Mohammed V University and has more than seven years of experience in education and training, including university-level teaching in French. He helps learners prepare for TCF and TEF Canada through practice exams and personalized study plans.",
+      "bio_fr": "Amine est examinateur du TCF en exercice. Titulaire d’un doctorat en sciences de l’Université Mohammed V, il compte plus de sept ans d’expérience en éducation et en formation, dont l’enseignement universitaire en français. Il accompagne les apprenants dans leur préparation au TCF et au TEF Canada avec des examens blancs et des plans d’étude personnalisés.",
       "photo": "/images/teacher-amine.jpg"
     },
     {
       "name": "Wilguens Louis",
-      "title_en": "French Instructor | A1–B2",
-      "title_fr": "Professeur de français | Niveaux A1 à B2",
-      "bio_en": "Wilguens has taught French from A1 to B2 at the Alliance Française in Santiago, Dominican Republic. His background in curriculum development and teacher training informs the learning materials he creates for students at different levels. He holds a master’s degree in educational institution management.",
-      "bio_fr": "Wilguens a enseigné le français du niveau A1 au niveau B2 à l’Alliance française de Santiago, en République dominicaine. Son expérience en conception de programmes et en formation des enseignants l’aide à créer des ressources adaptées à différents niveaux. Il est titulaire d’une maîtrise en gestion des établissements d’enseignement.",
+      "title_en": "Alliance Française Teaching Experience | French Instructor & Curriculum Coordinator",
+      "title_fr": "Enseignement à l’Alliance française | Professeur et coordonnateur pédagogique",
+      "bio_en": "Wilguens has taught French from A1 to B2 at the Alliance Française in Santiago, Dominican Republic. As a pedagogical coordinator, he supported teachers at affiliated schools and developed teaching materials for different levels. He also helped develop the French-language curriculum at a science high school and trained teachers in instruction and classroom management. He holds a master’s degree in educational institution management and has completed DELF rater training.",
+      "bio_fr": "Wilguens a enseigné le français du niveau A1 au niveau B2 à l’Alliance française de Santiago, en République dominicaine. Comme coordonnateur pédagogique, il a accompagné les enseignants des écoles affiliées et conçu des ressources adaptées à différents niveaux. Il a également contribué au programme de français d’un lycée scientifique et formé des enseignants aux pratiques pédagogiques et à la gestion de classe. Il est titulaire d’une maîtrise en gestion des établissements d’enseignement et a suivi une formation de correcteur du DELF.",
       "photo": "/images/teacher-wilguens-linkedin.jpg"
     },
     {
