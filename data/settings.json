@@ -15,7 +15,7 @@
     "students": "160+",
     "year": "2017",
     "success_rate": "92%",
-    "teachers": "5"
+    "teachers": "6"
   },
   "hero": {
     "title": "Dis \"Bonjour\"",
@@ -46,6 +46,14 @@
       "bio_en": "Amine holds a PhD in science from Mohammed V University and has more than seven years of experience in education and training, including university-level teaching in French. He teaches grammar, vocabulary and pronunciation and helps learners prepare for TCF and TEF Canada through practice exams and personalized study plans.",
       "bio_fr": "Titulaire d’un doctorat en sciences de l’Université Mohammed V, Amine compte plus de sept ans d’expérience en éducation et en formation, dont l’enseignement universitaire en français. Il enseigne la grammaire, le vocabulaire et la prononciation et accompagne les apprenants dans leur préparation au TCF et au TEF Canada avec des examens blancs et des plans d’étude personnalisés.",
       "photo": "/images/teacher-amine.jpg"
+    },
+    {
+      "name": "Wilguens Louis",
+      "title_en": "French Instructor | A1–B2",
+      "title_fr": "Professeur de français | Niveaux A1 à B2",
+      "bio_en": "Wilguens has taught French from A1 to B2 at the Alliance Française in Santiago, Dominican Republic. His background in curriculum development and teacher training informs the learning materials he creates for students at different levels. He holds a master’s degree in educational institution management.",
+      "bio_fr": "Wilguens a enseigné le français du niveau A1 au niveau B2 à l’Alliance française de Santiago, en République dominicaine. Son expérience en conception de programmes et en formation des enseignants l’aide à créer des ressources adaptées à différents niveaux. Il est titulaire d’une maîtrise en gestion des établissements d’enseignement.",
+      "photo": "/images/teacher-wilguens.jpg"
     },
     {
       "name": "Justin",
