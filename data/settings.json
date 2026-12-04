@@ -15,7 +15,7 @@
     "students": "160+",
     "year": "2017",
     "success_rate": "92%",
-    "teachers": "4"
+    "teachers": "5"
   },
   "hero": {
     "title": "Dis \"Bonjour\"",
@@ -38,6 +38,14 @@
       "bio_en": "Ambre holds a Master's in Natural Language Processing and a Bachelor's in Linguistics from INALCO Paris, both with honours. Fluent in French, English, and Japanese, and a native Mandarin speaker, she brings a strong academic foundation in language acquisition, phonetics, French grammar, and learner-centred instruction.",
       "bio_fr": "Ambre est titulaire d'un master en traitement automatique des langues et d'une licence en linguistique de l'INALCO Paris, tous deux obtenus avec mention. Elle parle couramment français, anglais et japonais, et sa langue maternelle est le mandarin. Son enseignement s'appuie sur une solide formation en acquisition du langage, phonétique, grammaire française et pédagogie centrée sur l'apprenant.",
       "photo": "/images/teacher-amber.jpg"
+    },
+    {
+      "name": "Amine Bendahou",
+      "title_en": "French Instructor | TCF & TEF Canada Preparation",
+      "title_fr": "Professeur de français | Préparation au TCF et au TEF Canada",
+      "bio_en": "Amine holds a PhD in science from Mohammed V University and has more than seven years of experience in education and training, including university-level teaching in French. He teaches grammar, vocabulary and pronunciation and helps learners prepare for TCF and TEF Canada through practice exams and personalized study plans.",
+      "bio_fr": "Titulaire d’un doctorat en sciences de l’Université Mohammed V, Amine compte plus de sept ans d’expérience en éducation et en formation, dont l’enseignement universitaire en français. Il enseigne la grammaire, le vocabulaire et la prononciation et accompagne les apprenants dans leur préparation au TCF et au TEF Canada avec des examens blancs et des plans d’étude personnalisés.",
+      "photo": "/images/teacher-amine.jpg"
     },
     {
       "name": "Justin",
