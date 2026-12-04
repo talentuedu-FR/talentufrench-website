@@ -617,6 +617,7 @@
                       <h3 class="teacher-name">${t.name}</h3>
                       <p class="teacher-title" data-en="${t.title_en || ''}" data-fr="${t.title_fr || t.title_en || ''}">${t.title_en || ''}</p>
                       <p class="teacher-bio" data-en="${t.bio_en || ''}" data-fr="${t.bio_fr || t.bio_en || ''}">${t.bio_en || ''}</p>
+                      ${t.profile_pdf ? `<p><a href="${t.profile_pdf}" data-en="Teacher profile (PDF)" data-fr="Profil de l’enseignant (PDF)">Teacher profile (PDF)</a></p>` : ''}
                     </div>`;
                 }).join('');
               }
